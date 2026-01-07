@@ -1,2 +1,22 @@
-# master-week-05-dimensionality-reduction
-Week 5: Dimensionality Reduction - IST707 Applied Machine Learning
+# Week 5: Dimensionality Reduction
+
+**Date**: 2/9
+**Topic**: 04-dimensionality-reduction
+
+## Contents
+
+- `assignment.ipynb` - Weekly assignment
+- `data/` - Dataset files for this week
+- `assets/` - Supporting images and resources
+- `lab/` - In-class lab exercises
+- `questions.md` - Discussion questions (if applicable)
+
+## Instructions
+
+1. Work through the assignment notebook
+2. Complete all exercises marked with exercise numbers
+3. Submit your completed notebook
+
+## Reading
+
+Chapter 8
